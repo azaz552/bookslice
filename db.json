@@ -1,0 +1,6 @@
+{
+  "books": [
+    { "id": 1, "title": "React Book", "author": "Author A", "imageUrl": "", "likes": 0, "rating": 0 },
+    { "id": 2, "title": "Vue Book", "author": "Author B", "imageUrl": "", "likes": 0, "rating": 0 }
+  ]
+}
